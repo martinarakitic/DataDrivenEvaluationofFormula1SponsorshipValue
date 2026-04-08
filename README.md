@@ -17,7 +17,7 @@ The dataset combines historical Formula 1 performance data with custom-built mar
 - Time period: 2023–2024 (performance data), with a focused subset for marketing analysis
 
 ### Key Variables
-<img src="![Key_Variables](https://github.com/user-attachments/assets/e7099c9d-2771-4652-a0c5-002928a67a4e)g" alt="Dashboard" style="width:50%; max-width:700px;">
+<img src="https://github.com/user-attachments/assets/e7099c9d-2771-4652-a0c5-002928a67a4e" alt="Key Variables" width="600">
 
 
 ### Data Preparation

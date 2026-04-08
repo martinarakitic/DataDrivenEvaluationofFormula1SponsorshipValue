@@ -63,4 +63,4 @@ The analysis shows that audience growth, consistency, and timing play a critical
 For sponsors, the opportunity lies not only in established champions, but in identifying emerging drivers before they reach peak visibility, where the return on investment is highest.
 
 ## Appendix: 
-View the full work log [here](data/F1_project_log.pdf) (PDF attached in the repository).
+View the full work log [here](appendix/F1_project_log.pdf) (PDF attached in the repository).

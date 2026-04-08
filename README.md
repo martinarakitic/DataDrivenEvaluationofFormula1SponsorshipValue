@@ -26,7 +26,7 @@ Custom marketing variables were created to approximate audience engagement and v
 
 ### Data Quality Assessment (ROCCC Framework)
 The dataset was evaluated using the ROCCC framework to ensure reliability and relevance for business analysis.
-![ROCCC_Framework](https://github.com/user-attachments/assets/d7dd89a8-5ad8-4388-a0fe-551b4d02b022)
+<img src="https://github.com/user-attachments/assets/e7099c9d-2771-4652-a0c5-002928a67a4e](https://github.com/user-attachments/assets/d7dd89a8-5ad8-4388-a0fe-551b4d02b022" alt="Key Variables" width="600">
 
 ## PROCESS
 ### Tools

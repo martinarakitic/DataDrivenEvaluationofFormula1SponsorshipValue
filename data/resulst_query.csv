@@ -1,0 +1,80 @@
+ime,prezime,sezona,konstruktor,ukupni_bodovi,ig_followers_start,ig_followers_end,rast_pratitelja,postotni_growth_pct,google_trends_score,main_sponsor,sponsor_industry
+Max,Verstappen,2024,"Red Bull",391,11000000,12500000,1500000,13.64,48,Bybit,Crypto
+Max,Verstappen,2024,"Red Bull",391,11000000,12500000,1500000,13.64,48,Oracle,Tech
+Lando,Norris,2024,McLaren,332,7300000,10800000,3500000,47.95,18,OKX,Crypto
+Lando,Norris,2024,McLaren,332,7300000,10800000,3500000,47.95,18,Google,Tech
+Charles,Leclerc,2024,Ferrari,302,13300000,16500000,3200000,24.06,16,Santander,Finance
+Charles,Leclerc,2024,Ferrari,302,13300000,16500000,3200000,24.06,16,HP,Tech
+Oscar,Piastri,2024,McLaren,247,1600000,2800000,1200000,75,16,Google,Tech
+Oscar,Piastri,2024,McLaren,247,1600000,2800000,1200000,75,16,OKX,Crypto
+Carlos,Sainz,2024,Ferrari,247,8400000,10200000,1800000,21.43,24,Santander,Finance
+Carlos,Sainz,2024,Ferrari,247,8400000,10200000,1800000,21.43,24,HP,Tech
+George,Russell,2024,Mercedes,216,5100000,6200000,1100000,21.57,14,INEOS,Chemical
+George,Russell,2024,Mercedes,216,5100000,6200000,1100000,21.57,14,Petronas,Energy
+Lewis,Hamilton,2024,Mercedes,200,35300000,38200000,2900000,8.22,15,Petronas,Energy
+Lewis,Hamilton,2024,Mercedes,200,35300000,38200000,2900000,8.22,15,INEOS,Chemical
+Sergio,Pérez,2024,"Red Bull",137,6700000,7200000,500000,7.46,23,Oracle,Tech
+Sergio,Pérez,2024,"Red Bull",137,6700000,7200000,500000,7.46,23,Bybit,Crypto
+Fernando,Alonso,2024,"Aston Martin",65,6400000,7100000,700000,10.94,40,Aramco,Energy
+Fernando,Alonso,2024,"Aston Martin",65,6400000,7100000,700000,10.94,40,Honda,Auto
+Pierre,Gasly,2024,"Alpine F1 Team",36,5000000,5600000,600000,12,38,BWT,"Water Tech"
+Nico,Hülkenberg,2024,"Haas F1 Team",32,1800000,2100000,300000,16.67,27,MoneyGram,Fintech
+Lance,Stroll,2024,"Aston Martin",24,1100000,1250000,150000,13.64,31,Aramco,Energy
+Lance,Stroll,2024,"Aston Martin",24,1100000,1250000,150000,13.64,31,Honda,Auto
+Esteban,Ocon,2024,"Alpine F1 Team",23,2300000,2500000,200000,8.7,17,BWT,"Water Tech"
+Yuki,Tsunoda,2024,"RB F1 Team",23,1800000,2300000,500000,27.78,33,"Cash App",Fintech
+Yuki,Tsunoda,2024,"RB F1 Team",23,1800000,2300000,500000,27.78,33,Visa,Finance
+Kevin,Magnussen,2024,"Haas F1 Team",13,1400000,1550000,150000,10.71,23,MoneyGram,Fintech
+Alexander,Albon,2024,Williams,10,2500000,3100000,600000,24,36,Kick,Streaming
+Alexander,Albon,2024,Williams,10,2500000,3100000,600000,24,36,Stake,Betting
+Daniel,Ricciardo,2024,"RB F1 Team",7,9100000,9500000,400000,4.4,9,"Cash App",Fintech
+Daniel,Ricciardo,2024,"RB F1 Team",7,9100000,9500000,400000,4.4,9,Visa,Finance
+Oliver,Bearman,2024,Ferrari,6,150000,1400000,1250000,833.33,7,HP,Tech
+Oliver,Bearman,2024,Ferrari,6,150000,1400000,1250000,833.33,7,Santander,Finance
+Franco,Colapinto,2024,Williams,5,300000,4200000,3900000,1300,16,Kick,Streaming
+Franco,Colapinto,2024,Williams,5,300000,4200000,3900000,1300,16,Stake,Betting
+Guanyu,Zhou,2024,Sauber,4,1400000,1600000,200000,14.29,26,NULL,NULL
+Liam,Lawson,2024,"RB F1 Team",4,450000,800000,350000,77.78,14,Visa,Finance
+Liam,Lawson,2024,"RB F1 Team",4,450000,800000,350000,77.78,14,"Cash App",Fintech
+Oliver,Bearman,2024,"Haas F1 Team",1,150000,1400000,1250000,833.33,7,MoneyGram,Fintech
+Valtteri,Bottas,2024,Sauber,0,4100000,4300000,200000,4.88,41,NULL,NULL
+Logan,Sargeant,2024,Williams,0,700000,850000,150000,21.43,10,Stake,Betting
+Logan,Sargeant,2024,Williams,0,700000,850000,150000,21.43,10,Kick,Streaming
+Max,Verstappen,2023,"Red Bull",530,9400000,11000000,1600000,17.02,43,Oracle,Tech
+Max,Verstappen,2023,"Red Bull",530,9400000,11000000,1600000,17.02,43,Bybit,Crypto
+Sergio,Pérez,2023,"Red Bull",260,5400000,6700000,1300000,24.07,29,Bybit,Crypto
+Sergio,Pérez,2023,"Red Bull",260,5400000,6700000,1300000,24.07,29,Oracle,Tech
+Lewis,Hamilton,2023,Mercedes,217,31500000,35300000,3800000,12.06,27,Petronas,Energy
+Lewis,Hamilton,2023,Mercedes,217,31500000,35300000,3800000,12.06,27,INEOS,Chemical
+Fernando,Alonso,2023,"Aston Martin",198,4900000,6400000,1500000,30.61,25,Cognizant,"IT Services"
+Fernando,Alonso,2023,"Aston Martin",198,4900000,6400000,1500000,30.61,25,Aramco,Energy
+Charles,Leclerc,2023,Ferrari,185,9500000,13300000,3800000,40,49,Shell,Energy
+Charles,Leclerc,2023,Ferrari,185,9500000,13300000,3800000,40,49,Santander,Finance
+Lando,Norris,2023,McLaren,182,5900000,7300000,1400000,23.73,23,OKX,Crypto
+Lando,Norris,2023,McLaren,182,5900000,7300000,1400000,23.73,23,Google,Tech
+Carlos,Sainz,2023,Ferrari,178,6200000,8400000,2200000,35.48,21,Santander,Finance
+Carlos,Sainz,2023,Ferrari,178,6200000,8400000,2200000,35.48,21,Shell,Energy
+George,Russell,2023,Mercedes,157,4000000,5100000,1100000,27.5,27,Petronas,Energy
+George,Russell,2023,Mercedes,157,4000000,5100000,1100000,27.5,27,INEOS,Chemical
+Oscar,Piastri,2023,McLaren,81,500000,1600000,1100000,220,24,OKX,Crypto
+Oscar,Piastri,2023,McLaren,81,500000,1600000,1100000,220,24,Google,Tech
+Lance,Stroll,2023,"Aston Martin",67,900000,1100000,200000,22.22,24,Cognizant,"IT Services"
+Lance,Stroll,2023,"Aston Martin",67,900000,1100000,200000,22.22,24,Aramco,Energy
+Esteban,Ocon,2023,"Alpine F1 Team",55,2000000,2300000,300000,15,24,BWT,"Water Tech"
+Pierre,Gasly,2023,"Alpine F1 Team",54,4100000,5000000,900000,21.95,27,BWT,"Water Tech"
+Alexander,Albon,2023,Williams,25,1900000,2500000,600000,31.58,37,NULL,NULL
+Yuki,Tsunoda,2023,AlphaTauri,14,1400000,1800000,400000,28.57,36,"PKN Orlen",Energy
+Yuki,Tsunoda,2023,AlphaTauri,14,1400000,1800000,400000,28.57,36,Honda,Auto
+Valtteri,Bottas,2023,"Alfa Romeo",10,3900000,4100000,200000,5.13,53,Kick,Streaming
+Valtteri,Bottas,2023,"Alfa Romeo",10,3900000,4100000,200000,5.13,53,Stake,Betting
+Daniel,Ricciardo,2023,AlphaTauri,6,7700000,9100000,1400000,18.18,16,Honda,Auto
+Guanyu,Zhou,2023,"Alfa Romeo",6,1100000,1400000,300000,27.27,42,Stake,Betting
+Guanyu,Zhou,2023,"Alfa Romeo",6,1100000,1400000,300000,27.27,42,Kick,Streaming
+Daniel,Ricciardo,2023,AlphaTauri,6,7700000,9100000,1400000,18.18,16,"PKN Orlen",Energy
+Nico,Hülkenberg,2023,"Haas F1 Team",6,1500000,1800000,300000,20,24,MoneyGram,Fintech
+Kevin,Magnussen,2023,"Haas F1 Team",3,1200000,1400000,200000,16.67,27,MoneyGram,Fintech
+Liam,Lawson,2023,AlphaTauri,2,150000,450000,300000,200,9,"PKN Orlen",Energy
+Liam,Lawson,2023,AlphaTauri,2,150000,450000,300000,200,9,Honda,Auto
+Logan,Sargeant,2023,Williams,1,250000,700000,450000,180,29,NULL,NULL
+Nyck,"de Vries",2023,AlphaTauri,0,500000,750000,250000,50,6,"PKN Orlen",Energy
+Nyck,"de Vries",2023,AlphaTauri,0,500000,750000,250000,50,6,Honda,Auto

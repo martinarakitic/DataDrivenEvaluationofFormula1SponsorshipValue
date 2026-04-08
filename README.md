@@ -61,3 +61,6 @@ For sponsors, the opportunity lies not only in established champions, but in ide
 Performance alone does not define sponsorship value in Formula 1.
 The analysis shows that audience growth, consistency, and timing play a critical role in determining a driver’s true marketing potential.
 For sponsors, the opportunity lies not only in established champions, but in identifying emerging drivers before they reach peak visibility, where the return on investment is highest.
+
+## Appendix: 
+- View full work log attached in repository

@@ -17,7 +17,8 @@ The dataset combines historical Formula 1 performance data with custom-built mar
 - Time period: 2023–2024 (performance data), with a focused subset for marketing analysis
 
 ### Key Variables
-![Key_Variables](https://github.com/user-attachments/assets/77a8cd38-7661-44e4-8ed4-11fb0bc44cc0)
+![Key_Variables](https://github.com/user-attachments/assets/e7099c9d-2771-4652-a0c5-002928a67a4e)
+
 
 ### Data Preparation
 Data from multiple tables was joined and transformed into a unified dataset. This included handling missing values, aligning data across sources, and preparing performance and marketing metrics for analysis.
@@ -25,8 +26,7 @@ Custom marketing variables were created to approximate audience engagement and v
 
 ### Data Quality Assessment (ROCCC Framework)
 The dataset was evaluated using the ROCCC framework to ensure reliability and relevance for business analysis.
-![ROCCC_Framework](https://github.com/user-attachments/assets/a3e47d44-be4d-4bdd-a873-2e70449ad5c2)
-
+![ROCCC_Framework](https://github.com/user-attachments/assets/d7dd89a8-5ad8-4388-a0fe-551b4d02b022)
 
 ## PROCESS
 ### Tools
@@ -48,7 +48,8 @@ Data joined and aggregated at driver-year level
 Multiple records per driver due to different sponsorship relationships
 
 ### Key Insights
-![Key_Insights_ _Business_Implications](https://github.com/user-attachments/assets/9e1ccc58-840b-441a-aaff-baa67b867066)
+![Key_Insights_ _Business_Implications](https://github.com/user-attachments/assets/afe14712-8993-496b-ac7a-257e6e1fe625)
+
 
 ### Key insights are visualized in the Power BI dashboard below.
 - slika PowerBI dashboard

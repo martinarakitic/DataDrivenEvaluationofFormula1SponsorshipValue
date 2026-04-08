@@ -4,4 +4,29 @@ Analyzing Formula 1 performance data to help sponsors identify high-value teams 
 Business Objective:
 How can sponsors identify Formula 1 teams and drivers that provide the most consistent marketing value based on performance data?
 
-Dataset
+### DATASET
+The dataset combines historical Formula 1 performance data with custom-built marketing metrics to evaluate sponsorship value. It integrates race results, driver and team information, and external indicators of audience interest and visibility.
+
+Source:
+- Kaggle dataset: Formula 1 World Championship (1950–2024)
+- Additional marketing data manually collected and engineered from external sources (Instagram and Google Trends)
+
+Structure
+- Multiple relational tables joined using driverId, constructorId, and raceId
+- Time period: 2023–2024 (performance data), with a focused subset for marketing analysis
+
+Key Variables
+- position, points – race performance indicators
+- grid – starting position
+- fastestLapTime, fastestLapSpeed – performance metrics
+- ig_followers_start, ig_followers_end – audience growth
+- google_trends_score – public interest over time
+- estimated_tier – sponsorship level classification
+
+Data Preparation
+Data from multiple tables was joined and transformed into a unified dataset. This included handling missing values, aligning data across sources, and preparing performance and marketing metrics for analysis.
+Custom marketing variables were created to approximate audience engagement and visibility.
+
+Data Quality Assessment (ROCCC Framework)
+The dataset was evaluated using the ROCCC framework to ensure reliability and relevance for business analysis.
+- ubaciti sliku

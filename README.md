@@ -52,7 +52,7 @@ Multiple records per driver due to different sponsorship relationships
 
 
 ### Key insights are visualized in the Power BI dashboard below.
-<img src="images/PowerBI_dashboard.png" alt="Power BI Dashboard" width="700">
+<img src="images/powerBI_dashboard.png" alt="Power BI Dashboard" width="700">
 
 ## CONSLUSION
 These insights reveal that sponsorship value in Formula 1 is driven not only by performance, but also by audience growth dynamics, driver lifecycle stage, and industry alignment.
